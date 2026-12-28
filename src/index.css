@@ -1,0 +1,43 @@
+:root {
+  --gsk-purple: #5c068c;
+  --gsk-purple-dark: #3d045c;
+  --gsk-orange: #f36633;
+  --gsk-orange-light: #ff8a5c;
+  --gsk-bg: #f4f0f7;
+  --gsk-surface: #ffffff;
+  --gsk-text: #1a1a24;
+  --gsk-muted: #5c5c6e;
+  --gsk-danger: #c41e3a;
+  --gsk-success: #0d7a4a;
+  --radius: 12px;
+  --shadow: 0 4px 24px rgba(92, 6, 140, 0.12);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  color: var(--gsk-text);
+  background: var(--gsk-bg);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+}
