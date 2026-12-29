@@ -1,6 +1,6 @@
 @echo off
 chcp 65001 >nul
-title Osobne financije
+title Osobne financije Antonio
 cd /d "%~dp0"
 
 where node >nul 2>&1

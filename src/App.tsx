@@ -170,7 +170,7 @@ export default function App() {
       <header className="header">
         <img src="/euro-icon.svg" alt="" className="header-icon" width={48} height={48} />
         <div>
-          <h1>Osobne financije</h1>
+          <h1>Osobne financije Antonio</h1>
           <p>Dnevno · mjesečno · godišnje</p>
         </div>
       </header>
