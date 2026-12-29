@@ -53,3 +53,34 @@ U repozitoriju: **Settings → Pages → Build and deployment → Source: GitHub
 Svaki push na `main` pokreće workflow **Deploy GitHub Pages**. Aplikacija je na:
 
 `https://<vaš-github-korisnik>.github.io/osobne-financije/`
+
+## Netlify (javni deploy)
+
+Datoteka **`netlify.toml`** definira build (`npm run build`, mapa `dist`).
+
+### Način A — jednim klikom (CLI)
+
+1. Dvaput kliknite **`Povezi-Netlify.bat`**
+2. Prijavite se na Netlify u pregledniku (prvi put)
+3. Netlify će ispisati **javni URL** (npr. `https://nešto.netlify.app`)
+
+Ručno:
+
+```bash
+npx netlify-cli login
+npx netlify-cli deploy --build --prod
+```
+
+### Način B — povezivanje s GitHubom (preporuka za stalni deploy)
+
+1. Otvorite [https://app.netlify.com](https://app.netlify.com) i prijavite se (možete **Sign up with GitHub**).
+2. **Add new site** → **Import an existing project** → **GitHub**.
+3. Odaberite repozitorij **`osobne-financije`**.
+4. Postavke (već u `netlify.toml`):
+   - Build command: `npm run build`
+   - Publish directory: `dist`
+5. **Deploy site**. Svaki push na `main` automatski objavljuje novu verziju.
+
+Javni link dijelite s drugima; u **Site configuration → Domain management** možete promijeniti ime (npr. `osobne-financije.netlify.app`).
+
+**Trenutni live URL:** https://osobne-financije-app.netlify.app

@@ -1,5 +1,7 @@
 node_modules/
 dist/
+.netlify/
+.pages-deploy/
 tsconfig.tsbuildinfo
 *.local
 .DS_Store
