@@ -1,6 +1,8 @@
-# Osobne financije
+# Osobne financije Antonio
 
 Jednostavna web aplikacija za praćenje osobnih financija na **dnevnoj**, **mjesečnoj** i **godišnjoj** razini.
+
+**Live (Netlify):** https://osobne-financije-app.netlify.app
 
 ## Značajke
 
