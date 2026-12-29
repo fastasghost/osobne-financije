@@ -2,7 +2,7 @@
 
 Jednostavna web aplikacija za praćenje osobnih financija na **dnevnoj**, **mjesečnoj** i **godišnjoj** razini.
 
-**Live (Netlify):** https://osobne-financije-app.netlify.app
+**Live (Netlify):** https://osobne-financije-antonio.netlify.app
 
 ## Značajke
 
@@ -85,4 +85,6 @@ npx netlify-cli deploy --build --prod
 
 Javni link dijelite s drugima; u **Site configuration → Domain management** možete promijeniti ime (npr. `osobne-financije.netlify.app`).
 
-**Trenutni live URL:** https://osobne-financije-app.netlify.app
+**Trenutni live URL:** https://osobne-financije-antonio.netlify.app  
+
+Pristup za deploy: vidi **`PRISTUP-DEPLOY.md`** i **`.env.example`**.
